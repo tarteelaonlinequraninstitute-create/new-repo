@@ -1,0 +1,4 @@
+{
+  "_help": "Add REAL teachers only. Each item: {\"slug\":\"ustadha-name\",\"name\":\"...\",\"gender\":\"female|male\",\"qualifications\":[\"Verified qualification 1\"],\"experience\":\"Verified years/summary\",\"teaches\":[\"Noorani Qaida\",\"Tajweed\"],\"bio\":\"Short factual bio\"}. Teacher names/photos should be published only with consent. While empty, the About and Female Teachers pages explain how teachers are matched, without naming anyone.",
+  "items": []
+}

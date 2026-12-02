@@ -1,0 +1,29 @@
+{
+  "name": "Tarteela Online Quran Institute",
+  "short_name": "Tarteela",
+  "tagline": "Learn the Holy Quran with Expert Teachers.",
+  "url": "https://tarteela.online",
+  "whatsapp": "923376058504",
+  "whatsapp_display": "+92 337 6058504",
+  "email": "tarteelaonlinequraninstitute@gmail.com",
+  "address": "",
+  "base_timezone_label": "Pakistan Standard Time (PKT, UTC+5)",
+  "default_wa_message": "Assalamu Alaikum, I am interested in online Quran classes at Tarteela Online Quran Institute. Please provide details about courses, timings and enrollment.",
+  "form_endpoint": "/api/enquiry",
+  "analytics": {
+    "ga4": "",
+    "gtm": "GTM-TLZKP7QP",
+    "meta_pixel": "",
+    "google_site_verification": "",
+    "bing_site_verification": ""
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/profile.php?id=61580886706152",
+    "instagram": "https://www.instagram.com/tarteelaonlinequraninstitute/",
+    "youtube": ""
+  },
+  "faq_schema": true,
+  "published": "2026-11-27",
+  "editorial_reviewer": "",
+  "indexnow_key": ""
+}

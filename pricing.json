@@ -1,0 +1,62 @@
+{
+  "currency_note": "Prices are monthly. Final fees are confirmed on WhatsApp after your requirements are discussed.",
+  "plans": [
+    {
+      "name": "Basic",
+      "price": "$30",
+      "period": "per month",
+      "classes": "2 days per week",
+      "duration": "",
+      "discount": "",
+      "features": [
+        "One-to-one live online classes",
+        "Qualified teacher matched to your level",
+        "Flexible timing in your time zone",
+        "Regular progress updates"
+      ],
+      "badge": ""
+    },
+    {
+      "name": "Standard",
+      "price": "$45",
+      "period": "per month",
+      "classes": "5 days per week",
+      "duration": "20 minutes per class",
+      "discount": "",
+      "features": [
+        "One-to-one live online classes",
+        "Qualified teacher matched to your level",
+        "Flexible timing in your time zone",
+        "Regular progress updates"
+      ],
+      "badge": ""
+    },
+    {
+      "name": "Premium",
+      "price": "$60",
+      "period": "per month",
+      "classes": "5 days per week",
+      "duration": "30 minutes per class",
+      "discount": "",
+      "features": [
+        "One-to-one live online classes",
+        "Qualified teacher matched to your level",
+        "Flexible timing in your time zone",
+        "Regular progress updates"
+      ],
+      "badge": ""
+    }
+  ],
+  "regional": [
+    {
+      "country": "Kuwait",
+      "range": "9 – 15 KWD",
+      "period": "per month"
+    },
+    {
+      "country": "Oman",
+      "range": "12 – 20 OMR",
+      "period": "per month"
+    }
+  ]
+}
