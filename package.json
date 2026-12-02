@@ -1,0 +1,14 @@
+{
+  "name": "tarteela-online-quran-institute",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website for Tarteela Online Quran Institute (static generator + small secure Node server)",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node server.mjs",
+    "audit": "node scripts/audit.mjs",
+    "hash-password": "node server.mjs hash-password"
+  }
+}

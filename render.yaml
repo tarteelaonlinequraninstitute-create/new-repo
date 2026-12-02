@@ -1,0 +1,32 @@
+# Render Blueprint - Node web service for site + admin + enquiry storage.
+services:
+  - type: web
+    name: tarteela-online
+    runtime: node
+    plan: starter            # persistent disks need a paid plan
+    buildCommand: node build.mjs
+    startCommand: node server.mjs
+    healthCheckPath: /
+    autoDeploy: true         # every push to main redeploys
+    branch: main
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: SITE_URL
+        value: https://tarteela.online
+      - key: TRUST_PROXY
+        value: "1"
+      - key: FORCE_HTTPS
+        value: "1"
+      - key: STORAGE_DIR
+        value: /var/data/storage
+      - key: ADMIN_PASSWORD_HASH
+        sync: false          # set in Render dashboard (npm run hash-password -- "your long password")
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ENQUIRY_WEBHOOK_URL
+        sync: false
+    disk:
+      name: tarteela-data
+      mountPath: /var/data
+      sizeGB: 1
